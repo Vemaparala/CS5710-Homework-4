@@ -4,6 +4,7 @@ Student ID: 700774602
 Course: CS5710 – Machine Learning
 Semester: Spring 2026
 University: University of Central Missouri
+
 ---
 # 📌 Overview
 
@@ -18,11 +19,11 @@ This assignment covers:
 
 # ✅ Part A: Calculations
 
-## 🔹 Q1: Hierarchical Clustering
+*## 🔹 Q1: Hierarchical Clustering*
 
 ---
 
-## 🔹 Q2: K-Means Clustering (K = 3)
+*## 🔹 Q2: K-Means Clustering (K = 3)*
 
 ---
 
@@ -35,7 +36,6 @@ This assignment covers:
 ## 🔹 Q1: NLP Processing Pipeline
 
 import spacy
-
 # Load English NLP model
 nlp = spacy.load("en_core_web_sm")
 
